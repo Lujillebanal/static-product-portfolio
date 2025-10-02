@@ -29,15 +29,11 @@
     <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
 
         <div class="container">
-            
             <a class="navbar-brand" href="{{ route('portfolio.home') }}" href="#Portfolio">Portfolio</a>
-
-            
-            <a class="nav-list" href="#home">Home</a>
-            <a class="nav-list" href="#about">About</a>
-            <a class="nav-list" href="#testimonials">Testimonials</a>
-            <a  class="nav-list"href="#contact">Contact</a>
-    
+        <a class="nav-list" href="#home">Home</a>
+        <a class="nav-list" href="#about">About</a>
+        <a class="nav-list" href="#testimonials">Testimonials</a>
+        <a class="nav-list" href="#contact">Contact</a>
 
         </div>
 

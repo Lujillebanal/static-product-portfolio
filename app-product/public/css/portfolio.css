@@ -1,92 +1,115 @@
 :root {
-
     --primary-color: #2c3e50;
-
     --secondary-color: #131a1f;
-
     --accent-color: #e74c3c;
-
     --text-light: #ecf0f1;
-
     --bg-dark: #34495e;
-
 }
- 
+
+/* NAVIGATION */
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(19, 26, 31, 0.95); /* semi-transparent */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+nav .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--text-light);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    color: var(--text-light);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: var(--accent-color);
+}
+
+/* HERO SECTION */
 .hero-section {
-
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
     background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
-
     color: white;
-
-    padding: 100px 0;
-
     text-align: center;
-
+    padding: 100px 20px;
 }
 
+/* Profile Image */
 .profile-img {
-
     width: 200px;
-
     height: 200px;
-
     border-radius: 50%;
-
     border: 5px solid white;
-
     margin-bottom: 30px;
-
     object-fit: cover;
-
 }
 
+/* General Sections */
 .section {
-
-    padding: 80px 0;
-
+    min-height: 100vh; /* Fullscreen */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 80px 20px;
 }
 
 .section-title {
-
     text-align: center;
-
     margin-bottom: 50px;
-
     color: var(--primary-color);
-
+    font-size: 2.5rem;
+    font-weight: bold;
 }
 
+/* Skills Tag */
 .skill-tag {
-
     background-color: var(--secondary-color);
-
     color: white;
-
     padding: 8px 15px;
-
     border-radius: 20px;
-
     margin: 5px;
-
     display: inline-block;
-
+    transition: background 0.3s ease;
+}
+.skill-tag:hover {
+    background-color: var(--accent-color);
 }
 
+/* Project Cards */
 .project-card {
-
-    transition: transform 0.3s ease;
-
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
     border: none;
-
     box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-
     margin-bottom: 30px;
-
 }
-
 .project-card:hover {
-
     transform: translateY(-5px);
-
     box-shadow: 0 8px 15px rgba(0,0,0,0.2);
 }

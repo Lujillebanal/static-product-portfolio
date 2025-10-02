@@ -20,9 +20,9 @@ class PortfolioController extends Controller
 
             'title' => 'Masterpieces  far closer',
 
-            'email' => 'john.doe@example.com',
+            'email' => 'lujillebanal08@gmail.com',
 
-            'phone' => '+639074562134',
+            'phone' => '+63 912 681 0872',
 
             'location' => 'PH, Manila',
 
